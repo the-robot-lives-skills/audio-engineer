@@ -167,8 +167,8 @@ impl Vst3 for GlissBass {}
 
 impl Plugin for GlissBass {
     const NAME: &'static str = "GlissBass";
-    const VENDOR: &'static str = "Noizu";
-    const URL: &'static str = "https://noizu.com";
+    const VENDOR: &'static str = "AcmeAudio";
+    const URL: &'static str = "https://acmeaudio.example";
     const VERSION: &'static str = "0.1.0";
 
     // Mono synth: stereo output, accept note events.
@@ -212,7 +212,7 @@ impl Plugin for GlissBass {
 }
 
 impl ClapPlugin for GlissBass {
-    const CLAP_ID: &'static str = "com.noizu.glissbass";
+    const CLAP_ID: &'static str = "com.acmeaudio.glissbass";
     const CLAP_FEATURES: &'static [ClapFeature] = &[
         ClapFeature::AudioEffect,
         ClapFeature::Stereo,

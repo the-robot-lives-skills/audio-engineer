@@ -46,7 +46,7 @@ cmake_minimum_required(VERSION 3.22)
 project(MySynth)
 add_subdirectory(JUCE)   # git submodule or FetchContent
 juce_add_plugin(MySynth
-    PLUGIN_MANUFACTURER_CODE Noizu
+    PLUGIN_MANUFACTURER_CODE AcmeAud
     PLUGIN_CODE MySy
     FORMATS VST3 AU Standalone     # CLAP via the clap-juce-extensions shim
     IS_SYNTH TRUE
